@@ -11,7 +11,7 @@
 
 - 🧑‍🎓 I’m an Learning at **Goverment School**
 
-- 💬 Ask me about **Python , Git , Linux**
+- 💬 Ask me about **Python , Git**
 
 - 📫 How to reach me **codewithadish@gmail.com**
   
@@ -32,7 +32,9 @@
 
 <h3 align="center">Connect with me:</h3>
 <p align="center">
-<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="Adish Nimnada" height="50" width="50" /></a>
+  <a href="https://medium.com/@codewithadish" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Adish Nimnada Medium" height="50" width="50" />
+  </a>
 </p>
 
 ---
@@ -42,15 +44,16 @@
   <a href="https://www.python.org" target="_blank" rel="noreferrer">
     <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Python-Light.svg" alt="python" width="50" height="50"/>
   </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Linux-Light.svg" alt="linux" width="50" height="50"/>
-  </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://github.com/tandpfun/skill-icons/blob/main/icons/Git.svg" alt="git" width="50" height="50"/>
   </a>
+  <a href="https://dart.dev" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Dart-Light.svg" alt="dart" width="50" height="50"/>
+  </a>
+  <a href="https://flutter.dev" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Flutter-Light.svg" alt="flutter" width="50" height="50"/>
+  </a>
 </p>
-
----
 
 <h3 align="center">Support:</h3>
 <p align="center"><a href="https://www.buymeacoffee.com"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="scar2001" /></a></p>
